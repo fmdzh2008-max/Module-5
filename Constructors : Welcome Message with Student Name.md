@@ -11,9 +11,11 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+<img width="801" height="630" alt="image" src="https://github.com/user-attachments/assets/763a2e41-24fd-40ed-8120-5ff64f2ea440" />
 
-Add code here
 
 ## Output
+<img width="770" height="141" alt="image" src="https://github.com/user-attachments/assets/8baceb77-ab4b-4004-bbf6-a12d2b9348f9" />
 
 ## Result
+Thus, the Python program that creates a **Student** class with a **default constructor** and a method to display a welcome message along with the student’s name provided by the user was executed successfully

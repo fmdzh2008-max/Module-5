@@ -21,9 +21,12 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+<img width="822" height="542" alt="image" src="https://github.com/user-attachments/assets/9cefa17b-6416-45b0-838d-d80769574225" />
+
 
 ## 🧪 Output
+<img width="566" height="92" alt="image" src="https://github.com/user-attachments/assets/b8bea77b-5c16-4d08-858f-795c248cd02a" />
 
 ## Result
+Thus,the  to implement a **destructor** in Python using a simple class was executed successfully
 
